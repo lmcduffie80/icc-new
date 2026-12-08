@@ -66,6 +66,14 @@ export function Footer() {
               </li>
               <li>
                 <Link
+                  href="/services"
+                  className="text-muted-foreground transition-colors hover:text-foreground"
+                >
+                  Services
+                </Link>
+              </li>
+              <li>
+                <Link
                   href="/contact"
                   className="text-muted-foreground transition-colors hover:text-foreground"
                 >

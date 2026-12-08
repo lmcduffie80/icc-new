@@ -17,6 +17,7 @@ import { useDistributorStatus } from '@/lib/use-distributor-status';
 // Nav link slugs (tenant prefix is added at render time via usePathname)
 const NAV_SLUGS = [
   { slug: 'about',            label: 'About'         },
+  { slug: 'services',         label: 'Services'      },
   { slug: 'shop',             label: 'Shop'          },
   { slug: 'distributor',      label: 'Distributor'   },
   { slug: 'crop',             label: 'Crop Planning' },
@@ -65,7 +66,7 @@ export function Header() {
     <>
       <header className="sticky top-0 z-40 border-b border-border/40 bg-background/95 backdrop-blur">
         <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
-          <div className="flex h-16 items-center justify-between">
+          <div className="flex h-20 items-center justify-between">
             {/* Logo */}
             <Link href="/" className="flex items-center gap-2" aria-label="Innovative Crop Care home">
               <Image
@@ -74,7 +75,7 @@ export function Header() {
                 width={773}
                 height={332}
                 quality={100}
-                className="h-10 w-auto"
+                className="h-14 w-auto"
               />
             </Link>
 
@@ -199,7 +200,7 @@ export function Header() {
                 width={773}
                 height={332}
                 quality={100}
-                className="h-10 w-auto"
+                className="h-14 w-auto"
               />
             </Link>
             <button
